@@ -78,3 +78,9 @@ src/
 - Shopping list generation
 - Meal planning features
 - Community recipe sharing
+
+  
+
+## Links  
+- 🌐 [Live Demo (Vercel)](https://smart-recipe-generator-unthinkable.netlify.app/)  
+- 📂 [GitHub Repository]( https://github.com/saumya-2908/2201641550100_Saumya_Yadav-Smart-Recipe-Generator)  
